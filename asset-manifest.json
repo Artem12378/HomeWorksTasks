@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/HomeWorksTasks/static/css/main.f37903c1.css",
+    "main.js": "/HomeWorksTasks/static/js/main.6ba3bd21.js",
+    "static/js/787.66cb4309.chunk.js": "/HomeWorksTasks/static/js/787.66cb4309.chunk.js",
+    "static/media/avatar.png": "/HomeWorksTasks/static/media/avatar.d947cb9d0d13765666b6.png",
+    "index.html": "/HomeWorksTasks/index.html",
+    "main.f37903c1.css.map": "/HomeWorksTasks/static/css/main.f37903c1.css.map",
+    "main.6ba3bd21.js.map": "/HomeWorksTasks/static/js/main.6ba3bd21.js.map",
+    "787.66cb4309.chunk.js.map": "/HomeWorksTasks/static/js/787.66cb4309.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f37903c1.css",
+    "static/js/main.6ba3bd21.js"
+  ]
+}
